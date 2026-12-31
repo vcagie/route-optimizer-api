@@ -12,7 +12,7 @@ MAX_LOCATIONS = 25
 # a time-bounded metaheuristic search.
 EXACT_SOLVER_MAX_LOCATIONS = 15
 HEURISTIC_TIME_LIMIT_SECONDS = 2
-ORS_MATRIX_URL = "https://api.openrouteservice.org/v2/matrix/driving-car"
+ORS_MATRIX_URL = "https://api.heigit.org/openrouteservice/v2/matrix/driving-car"
 ORS_TIMEOUT_SECONDS = 10
 
 
